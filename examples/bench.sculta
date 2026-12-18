@@ -1,0 +1,11 @@
+# Rest spot: free space between supports matters at a low camera angle.
+units("m")
+w = 1.60
+d = 0.50
+h = 0.46
+_supporto = box(0.12,d-0.08,h-0.08,z0=0) | bevel(vertical,0.02,segs=1)
+  | mat("ghisa",color=(0.20,0.25,0.28),metallic=0.94,roughness=0.59)
+piede_sx = _supporto | move(-w*0.32,0,0)
+piede_dx = _supporto | move(w*0.32,0,0)
+seduta = box(w,d,0.08,z0=h-0.08) | bevel(vertical,0.045,segs=2)
+  | mat("miele",color=(0.72,0.43,0.19),roughness=0.6)

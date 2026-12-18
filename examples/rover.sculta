@@ -1,0 +1,14 @@
+# Survey rover. Wheels spin around their own X axes. Front is -Y.
+units("m")
+x_wheel = 0.68
+y_axle = 0.50
+r = 0.25
+scafo = box(1.20,1.70,0.32,z0=0.18) | bevel(vertical,0.11,segs=1)
+  | mat("ocra",color=(0.91,0.48,0.13),roughness=0.5)
+cabina = loft([(0.50,[(-0.48,-0.61),(0.48,-0.61),(0.48,0.48),(-0.48,0.48)]),(1.04,[(-0.37,-0.24),(0.37,-0.24),(0.37,0.39),(-0.37,0.39)])])
+  | flat() | mat("visiera",color=(0.13,0.28,0.34),roughness=0.24)
+_ruota = cyl(r,0.16,segs=16,axis=x) | smooth(35) | mat("gomma",color=(0.15,0.16,0.18),roughness=0.83)
+ruota_as = _ruota | move(-x_wheel,-y_axle,r) | pivot("center")
+ruota_ad = _ruota | move(x_wheel,-y_axle,r) | pivot("center")
+ruota_ps = _ruota | move(-x_wheel,y_axle,r) | pivot("center")
+ruota_pd = _ruota | move(x_wheel,y_axle,r) | pivot("center")

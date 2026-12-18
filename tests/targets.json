@@ -1,0 +1,12 @@
+{
+  "crate": {"size_xyz": [1.20,0.80,0.90], "parts": ["slitta","cassa","coperta","fermo_sx","fermo_dx"]},
+  "door": {"size_xyz": [1.08,0.19,2.10], "parts": ["anta","piastra","pomolo"], "pivot": {"node":"Cardine", "xyz":[-0.54,0,0]}},
+  "barrel": {"size_xyz": [0.71,0.71,0.96], "parts": ["botte","cerchio_basso","cerchio_alto"]},
+  "arch": {"size_xyz": [2.4,0.32,2.8], "parts": ["spalla_sx","spalla_dx","corona"]},
+  "bench": {"size_xyz": [1.6,0.5,0.46], "parts": ["piede_sx","piede_dx","seduta"]},
+  "rover": {"size_xyz": [1.52,1.7,1.04], "parts": ["scafo","cabina","ruota_as","ruota_ad","ruota_ps","ruota_pd"], "pivot": {"node":"ruota_as", "xyz":[-0.68,-0.5,0.25]}},
+  "pine": {"size_xyz": [1.80,1.80,3.0], "parts": ["tronco","fronda_bassa","fronda_media","cima"]},
+  "beacon": {"size_xyz": [0.72,0.72,1.22], "parts": ["piede","fusto","faro","tetto"]},
+  "relic": {"size_xyz": [0.60,0.24,1.06], "parts": ["manico","testa","gemma"], "pivot": {"node":"Presa", "xyz":[0,0,0.22]}},
+  "wall": {"size_xyz": [2.00,0.24,3.00], "parts": ["pannello","cornice"]}
+}

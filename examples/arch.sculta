@@ -1,0 +1,10 @@
+# Gate: the polygon is in XY before rotation into XZ. Clear rectangle: 1.6 x 2.1.
+units("m")
+w = 2.4
+d = 0.32
+rise = 2.1
+_pilastro = box(0.4,d,rise,z0=0) | mat("arenaria",color=(0.68,0.58,0.44),roughness=0.86)
+spalla_sx = _pilastro | move(-w/2+0.2,0,0)
+spalla_dx = _pilastro | move(w/2-0.2,0,0)
+corona = extrude2d([(-1.2,2.1),(-0.8,2.1),(-0.48,2.42),(0,2.57),(0.48,2.42),(0.8,2.1),(1.2,2.1),(1.2,2.8),(-1.2,2.8)],-d/2,d/2)
+  | rot(90,0,0) | mat("calcare",color=(0.83,0.76,0.60),roughness=0.8)

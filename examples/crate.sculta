@@ -1,0 +1,13 @@
+# Cargo / front = -Y. Two bright latches identify the accessible side.
+units("m")
+w = 1.20
+d = 0.80
+h = 0.90
+foot = 0.10
+lip = 0.12
+slitta = box(w-0.12,d-0.12,foot,z0=0) | bevel(vertical,0.045,segs=1) | mat("basalto",color=(0.13,0.18,0.23),roughness=0.76)
+cassa = box(w-0.06,d-0.12,h-foot-lip,z0=foot) | bevel(vertical,0.055,segs=1) | mat("oceano",color=(0.12,0.40,0.46),roughness=0.62)
+coperta = box(w,d,lip,z0=h-lip) | bevel(vertical,0.065,segs=1) | mat("litorale",color=(0.34,0.63,0.63),roughness=0.53)
+_fermo = box(0.13,0.06,0.18) | mat("segnale",color=(1.0,0.61,0.12),roughness=0.43)
+fermo_sx = _fermo | move(-w*0.29,-d/2+0.03,h-lip-0.09)
+fermo_dx = _fermo | move(w*0.29,-d/2+0.03,h-lip-0.09)

@@ -1,0 +1,12 @@
+# Leaf only: build the frame in a separate module. Group pivot at left edge.
+units("m")
+w = 1.08
+h = 2.10
+t = 0.08
+x_grip = w/2-0.14
+anta = box(w,t,h,z0=0) | mat("oceano",color=(0.12,0.40,0.46),roughness=0.62)
+  | group("Cardine",pivot=(-w/2,0,0))
+piastra = box(0.14,0.02,0.32,at=(x_grip,-t/2-0.01,1.04)) | bevel(vertical,0.006,segs=1)
+  | mat("basalto",color=(0.13,0.18,0.23),roughness=0.76) | group("Cardine")
+pomolo = cyl(0.052,0.09,segs=12,axis=y,at=(x_grip,-t/2-0.065,1.04))
+  | mat("ottone",color=(0.84,0.60,0.25),metallic=1,roughness=0.38) | group("Cardine")
